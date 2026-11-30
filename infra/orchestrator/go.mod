@@ -3,7 +3,7 @@ module github.com/AndEnd-Collective/runsecure/infra/orchestrator
 go 1.27.1
 
 require (
-	github.com/AndEnd-Collective/runsecure/infra/telemetry v0.0.0-20261130081932-b25ab3c17287
+	github.com/AndEnd-Collective/runsecure/infra/telemetry v0.0.0-20261130090223-f67c154601e9
 	github.com/google/uuid v1.6.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/net v0.63.0
