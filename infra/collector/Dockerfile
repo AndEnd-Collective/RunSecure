@@ -15,7 +15,7 @@ RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache
     test "$(builder version 2>&1)" = "ocb version v0.164.0" && \
     CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} builder --skip-strict-versioning=false --config=/build/builder-config.yaml
 
-FROM debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2 AS native-runtime
+FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS native-runtime
 # Journald receiver invokes a real journalctl. Its journal-format compatibility
 # with the selected Bottlerocket release is a live commissioning requirement.
 RUN apt-get update && apt-get upgrade -y && \
