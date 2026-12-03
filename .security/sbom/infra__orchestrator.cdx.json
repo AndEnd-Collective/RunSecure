@@ -86,15 +86,15 @@
    "version": "v0.27.1"
   },
   {
-   "bom-ref": "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
+   "bom-ref": "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "github.com/go-openapi/swag/conv",
-   "purl": "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
+   "purl": "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
    "scope": "optional",
    "type": "library",
-   "version": "v0.29.2"
+   "version": "v0.29.3"
   },
   {
    "bom-ref": "pkg:golang/github.com/go-openapi/swag/fileutils@v0.27.1",
@@ -108,15 +108,15 @@
    "version": "v0.27.1"
   },
   {
-   "bom-ref": "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
+   "bom-ref": "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "github.com/go-openapi/swag/jsonutils",
-   "purl": "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
+   "purl": "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
    "scope": "optional",
    "type": "library",
-   "version": "v0.29.2"
+   "version": "v0.29.3"
   },
   {
    "bom-ref": "pkg:golang/github.com/go-openapi/swag/loading@v0.27.1",
@@ -152,15 +152,15 @@
    "version": "v0.27.1"
   },
   {
-   "bom-ref": "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
+   "bom-ref": "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "github.com/go-openapi/swag/pools",
-   "purl": "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
+   "purl": "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
    "scope": "optional",
    "type": "library",
-   "version": "v0.29.2"
+   "version": "v0.29.3"
   },
   {
    "bom-ref": "pkg:golang/github.com/go-openapi/swag/stringutils@v0.27.1",
@@ -174,15 +174,15 @@
    "version": "v0.27.1"
   },
   {
-   "bom-ref": "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+   "bom-ref": "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "github.com/go-openapi/swag/typeutils",
-   "purl": "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+   "purl": "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
    "scope": "optional",
    "type": "library",
-   "version": "v0.29.2"
+   "version": "v0.29.3"
   },
   {
    "bom-ref": "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
@@ -582,9 +582,9 @@
   },
   {
    "dependsOn": [
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2"
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3"
    ],
-   "ref": "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2"
+   "ref": "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3"
   },
   {
    "dependsOn": [],
@@ -592,19 +592,19 @@
   },
   {
    "dependsOn": [
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/go.yaml.in/yaml/v3@v3.0.6"
    ],
-   "ref": "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2"
+   "ref": "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3"
   },
   {
    "dependsOn": [
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/go.yaml.in/yaml/v3@v3.0.6"
    ],
@@ -620,7 +620,7 @@
   },
   {
    "dependsOn": [],
-   "ref": "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2"
+   "ref": "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3"
   },
   {
    "dependsOn": [],
@@ -628,14 +628,14 @@
   },
   {
    "dependsOn": [],
-   "ref": "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2"
+   "ref": "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3"
   },
   {
    "dependsOn": [
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/go.yaml.in/yaml/v3@v3.0.6"
    ],
    "ref": "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1"
@@ -644,15 +644,15 @@
    "dependsOn": [
     "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/fileutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/loading@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/mangling@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/netutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/stringutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/go.yaml.in/yaml/v3@v3.0.6"
    ],
@@ -779,15 +779,15 @@
     "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
     "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/fileutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/loading@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/mangling@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/netutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/stringutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag@v0.27.1",
     "pkg:golang/github.com/google/gnostic-models@v0.7.1",
@@ -824,15 +824,15 @@
     "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
     "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/fileutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/loading@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/mangling@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/netutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/stringutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag@v0.27.1",
     "pkg:golang/github.com/google/gnostic-models@v0.7.1",
@@ -880,15 +880,15 @@
     "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
     "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/fileutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/jsonutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/loading@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/mangling@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/netutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/pools@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/stringutils@v0.27.1",
-    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.2",
+    "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag@v0.27.1",
     "pkg:golang/github.com/google/gnostic-models@v0.7.1",
