@@ -81,7 +81,7 @@ No third-party dependencies.
 | `gopkg.in/inf.v0@v0.9.1` | fourth party | k8s.io/api@v0.37.3 | go-inf/inf |
 | `k8s.io/klog/v2@v2.140.0` | fourth party | k8s.io/api@v0.37.3 | Kubernetes (CNCF) |
 | `k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad` | fourth party | k8s.io/api@v0.37.3 | Kubernetes (CNCF) |
-| `k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab` | fourth party | k8s.io/api@v0.37.3 | Kubernetes (CNCF) |
+| `k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4` | fourth party | k8s.io/api@v0.37.3 | Kubernetes (CNCF) |
 | `sigs.k8s.io/json@v0.0.0-20260909141634-11ed52e25bc5` | fourth party | k8s.io/api@v0.37.3 | Kubernetes SIGs (CNCF) |
 | `sigs.k8s.io/randfill@v1.0.0` | fourth party | k8s.io/api@v0.37.3 | Kubernetes SIGs (CNCF) |
 | `sigs.k8s.io/structured-merge-diff/v6@v6.4.2` | fourth party | k8s.io/api@v0.37.3 | Kubernetes SIGs (CNCF) |
