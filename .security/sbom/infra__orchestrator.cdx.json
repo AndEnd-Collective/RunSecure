@@ -473,15 +473,15 @@
    "version": "v0.0.0-20260721132016-d427ff9ee9ad"
   },
   {
-   "bom-ref": "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab",
+   "bom-ref": "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "k8s.io/utils",
-   "purl": "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab",
+   "purl": "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4",
    "scope": "optional",
    "type": "library",
-   "version": "v0.0.0-20261023123148-ca04ba58ecab"
+   "version": "v0.0.0-20261203222508-229abab9d2c4"
   },
   {
    "bom-ref": "pkg:golang/sigs.k8s.io/json@v0.0.0-20260909141634-11ed52e25bc5",
@@ -763,7 +763,7 @@
     "pkg:golang/k8s.io/apimachinery@v0.37.3",
     "pkg:golang/k8s.io/klog/v2@v2.140.0",
     "pkg:golang/k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad",
-    "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab",
+    "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4",
     "pkg:golang/sigs.k8s.io/json@v0.0.0-20260909141634-11ed52e25bc5",
     "pkg:golang/sigs.k8s.io/randfill@v1.0.0",
     "pkg:golang/sigs.k8s.io/structured-merge-diff/v6@v6.4.2",
@@ -807,7 +807,7 @@
     "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
     "pkg:golang/k8s.io/klog/v2@v2.140.0",
     "pkg:golang/k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad",
-    "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab",
+    "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4",
     "pkg:golang/sigs.k8s.io/json@v0.0.0-20260909141634-11ed52e25bc5",
     "pkg:golang/sigs.k8s.io/randfill@v1.0.0",
     "pkg:golang/sigs.k8s.io/structured-merge-diff/v6@v6.4.2",
@@ -858,7 +858,7 @@
     "pkg:golang/k8s.io/apimachinery@v0.37.3",
     "pkg:golang/k8s.io/klog/v2@v2.140.0",
     "pkg:golang/k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad",
-    "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab",
+    "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4",
     "pkg:golang/sigs.k8s.io/json@v0.0.0-20260909141634-11ed52e25bc5",
     "pkg:golang/sigs.k8s.io/randfill@v1.0.0",
     "pkg:golang/sigs.k8s.io/structured-merge-diff/v6@v6.4.2",
@@ -899,7 +899,7 @@
     "pkg:golang/google.golang.org/protobuf@v1.36.12",
     "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
     "pkg:golang/k8s.io/klog/v2@v2.140.0",
-    "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab",
+    "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4",
     "pkg:golang/sigs.k8s.io/json@v0.0.0-20260909141634-11ed52e25bc5",
     "pkg:golang/sigs.k8s.io/randfill@v1.0.0",
     "pkg:golang/sigs.k8s.io/structured-merge-diff/v6@v6.4.2",
@@ -913,7 +913,7 @@
     "pkg:golang/github.com/go-logr/logr@v1.4.4",
     "pkg:golang/k8s.io/klog/v2@v2.140.0"
    ],
-   "ref": "pkg:golang/k8s.io/utils@v0.0.0-20261023123148-ca04ba58ecab"
+   "ref": "pkg:golang/k8s.io/utils@v0.0.0-20261203222508-229abab9d2c4"
   },
   {
    "dependsOn": [],
