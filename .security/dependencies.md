@@ -49,7 +49,7 @@ No third-party dependencies.
 | `github.com/emicklei/go-restful/v3@v3.13.0` | fourth party | k8s.io/client-go@v0.37.3 | emicklei/go-restful |
 | `github.com/fxamacker/cbor/v2@v2.10.0` | fourth party | k8s.io/api@v0.37.3 | fxamacker/cbor |
 | `github.com/go-logr/logr@v1.4.4` | fourth party | k8s.io/api@v0.37.3 | go-logr |
-| `github.com/go-openapi/jsonpointer@v1.0.3` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
+| `github.com/go-openapi/jsonpointer@v1.0.4` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
 | `github.com/go-openapi/jsonreference@v1.0.3` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
 | `github.com/go-openapi/swag/cmdutils@v0.27.1` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
 | `github.com/go-openapi/swag/conv@v0.29.3` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
@@ -63,7 +63,7 @@ No third-party dependencies.
 | `github.com/go-openapi/swag/typeutils@v0.29.3` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
 | `github.com/go-openapi/swag/yamlutils@v0.27.1` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
 | `github.com/go-openapi/swag@v0.27.1` | fourth party | k8s.io/apimachinery@v0.37.3 | go-openapi |
-| `github.com/google/gnostic-models@v0.7.1` | fourth party | k8s.io/apimachinery@v0.37.3 | google/gnostic-models (Google) |
+| `github.com/google/gnostic-models@v0.7.2` | fourth party | k8s.io/apimachinery@v0.37.3 | google/gnostic-models (Google) |
 | `github.com/json-iterator/go@v1.1.12` | fourth party | k8s.io/api@v0.37.3 | json-iterator |
 | `github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd` | fourth party | k8s.io/api@v0.37.3 | modern-go |
 | `github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee` | fourth party | k8s.io/api@v0.37.3 | modern-go |
