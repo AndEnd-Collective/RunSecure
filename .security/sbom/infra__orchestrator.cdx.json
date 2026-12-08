@@ -53,15 +53,15 @@
    "version": "v1.4.4"
   },
   {
-   "bom-ref": "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
+   "bom-ref": "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "github.com/go-openapi/jsonpointer",
-   "purl": "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
+   "purl": "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4",
    "scope": "optional",
    "type": "library",
-   "version": "v1.0.3"
+   "version": "v1.0.4"
   },
   {
    "bom-ref": "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
@@ -207,15 +207,15 @@
    "version": "v0.27.1"
   },
   {
-   "bom-ref": "pkg:golang/github.com/google/gnostic-models@v0.7.1",
+   "bom-ref": "pkg:golang/github.com/google/gnostic-models@v0.7.2",
    "licenses": [
     "Apache-2.0"
    ],
    "name": "github.com/google/gnostic-models",
-   "purl": "pkg:golang/github.com/google/gnostic-models@v0.7.1",
+   "purl": "pkg:golang/github.com/google/gnostic-models@v0.7.2",
    "scope": "optional",
    "type": "library",
-   "version": "v0.7.1"
+   "version": "v0.7.2"
   },
   {
    "bom-ref": "pkg:golang/github.com/google/uuid@v1.6.0",
@@ -568,11 +568,11 @@
   },
   {
    "dependsOn": [],
-   "ref": "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3"
+   "ref": "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4"
   },
   {
    "dependsOn": [
-    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3"
+    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4"
    ],
    "ref": "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3"
   },
@@ -642,7 +642,7 @@
   },
   {
    "dependsOn": [
-    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
+    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/fileutils@v0.27.1",
@@ -663,7 +663,7 @@
     "pkg:golang/go.yaml.in/yaml/v3@v3.0.6",
     "pkg:golang/google.golang.org/protobuf@v1.36.12"
    ],
-   "ref": "pkg:golang/github.com/google/gnostic-models@v0.7.1"
+   "ref": "pkg:golang/github.com/google/gnostic-models@v0.7.2"
   },
   {
    "dependsOn": [],
@@ -776,7 +776,7 @@
     "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
     "pkg:golang/github.com/fxamacker/cbor/v2@v2.10.0",
     "pkg:golang/github.com/go-logr/logr@v1.4.4",
-    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
+    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4",
     "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
@@ -790,7 +790,7 @@
     "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag@v0.27.1",
-    "pkg:golang/github.com/google/gnostic-models@v0.7.1",
+    "pkg:golang/github.com/google/gnostic-models@v0.7.2",
     "pkg:golang/github.com/google/uuid@v1.6.0",
     "pkg:golang/github.com/json-iterator/go@v1.1.12",
     "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
@@ -821,7 +821,7 @@
     "pkg:golang/github.com/emicklei/go-restful/v3@v3.13.0",
     "pkg:golang/github.com/fxamacker/cbor/v2@v2.10.0",
     "pkg:golang/github.com/go-logr/logr@v1.4.4",
-    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
+    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4",
     "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
@@ -835,7 +835,7 @@
     "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag@v0.27.1",
-    "pkg:golang/github.com/google/gnostic-models@v0.7.1",
+    "pkg:golang/github.com/google/gnostic-models@v0.7.2",
     "pkg:golang/github.com/google/uuid@v1.6.0",
     "pkg:golang/github.com/json-iterator/go@v1.1.12",
     "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
@@ -877,7 +877,7 @@
     "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
     "pkg:golang/github.com/emicklei/go-restful/v3@v3.13.0",
     "pkg:golang/github.com/go-logr/logr@v1.4.4",
-    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.3",
+    "pkg:golang/github.com/go-openapi/jsonpointer@v1.0.4",
     "pkg:golang/github.com/go-openapi/jsonreference@v1.0.3",
     "pkg:golang/github.com/go-openapi/swag/cmdutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag/conv@v0.29.3",
@@ -891,7 +891,7 @@
     "pkg:golang/github.com/go-openapi/swag/typeutils@v0.29.3",
     "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.27.1",
     "pkg:golang/github.com/go-openapi/swag@v0.27.1",
-    "pkg:golang/github.com/google/gnostic-models@v0.7.1",
+    "pkg:golang/github.com/google/gnostic-models@v0.7.2",
     "pkg:golang/github.com/google/uuid@v1.6.0",
     "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
     "pkg:golang/go.yaml.in/yaml/v2@v2.4.5",
