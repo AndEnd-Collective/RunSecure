@@ -29,7 +29,7 @@ Matches a maintainer has worked through. The conclusions are kept in
 
 | Advisory | Severity | Package | Module | How it reaches us | Upstream | Assessment |
 |---|---|---|---|---|---|---|
-| CVE-2023-44487 | high | `golang.org/x/net@v0.63.0` | `infra/orchestrator` | golang.org/x/net@v0.63.0 (third party (direct)) | [The Go project (golang.org/x sub-repositories)](https://github.com/golang/go/issues) | **False positive.** HTTP/2 Rapid Reset was fixed in golang.org/x/net v0.17.0 (October 2023). Every module here requires a release far newer than that. dep-scan's record for this CVE carries a malformed version range that matches every version, so it flags any x/net. ([reference](https://pkg.go.dev/vuln/GO-2023-2102)) |
+| CVE-2023-44487 | high | `golang.org/x/net@v0.64.0` | `infra/orchestrator` | golang.org/x/net@v0.64.0 (third party (direct)) | [The Go project (golang.org/x sub-repositories)](https://github.com/golang/go/issues) | **False positive.** HTTP/2 Rapid Reset was fixed in golang.org/x/net v0.17.0 (October 2023). Every module here requires a release far newer than that. dep-scan's record for this CVE carries a malformed version range that matches every version, so it flags any x/net. ([reference](https://pkg.go.dev/vuln/GO-2023-2102)) |
 
 ## Pinned components
 
