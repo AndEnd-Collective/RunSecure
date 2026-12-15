@@ -3,7 +3,7 @@ module github.com/AndEnd-Collective/runsecure/infra/socket-proxy
 go 1.27.1
 
 require (
-	github.com/AndEnd-Collective/runsecure/infra/telemetry v0.0.0-20261209001819-c3d56b9175ca
+	github.com/AndEnd-Collective/runsecure/infra/telemetry v0.0.0-20261215164923-5599b131735e
 	github.com/stretchr/testify v1.12.1
 )
 
