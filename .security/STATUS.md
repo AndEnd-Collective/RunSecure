@@ -12,7 +12,7 @@ show when it was last checked. How to read it: [README.md](README.md).
 |---|---|---|---|---|---|---|
 | `infra/collector/processor` | 18 | 5 | 13 | 0 | none | none |
 | `infra/collector/tests/admission` | 0 | 0 | 0 | 0 | none | none |
-| `infra/orchestrator` | 48 | 7 | 41 | 0 | none | 1 |
+| `infra/orchestrator` | 48 | 7 | 41 | 0 | none | none |
 | `infra/socket-proxy` | 1 | 1 | 0 | 0 | none | none |
 | `infra/telemetry` | 0 | 0 | 0 | 0 | none | none |
 | `tests/integration/orchestrator/compose/mock-github` | 0 | 0 | 0 | 0 | none | none |
@@ -24,12 +24,13 @@ None. Every advisory dep-scan matched has a reviewed assessment below, or nothin
 
 ## Assessed advisories
 
-Matches a maintainer has worked through. The conclusions are kept in
-[assessments.yml](assessments.yml); each has a reference you can check.
+None.
 
-| Advisory | Severity | Package | Module | How it reaches us | Upstream | Assessment |
-|---|---|---|---|---|---|---|
-| CVE-2023-44487 | high | `golang.org/x/net@v0.64.0` | `infra/orchestrator` | golang.org/x/net@v0.64.0 (third party (direct)) | [The Go project (golang.org/x sub-repositories)](https://github.com/golang/go/issues) | **False positive.** HTTP/2 Rapid Reset was fixed in golang.org/x/net v0.17.0 (October 2023). Every module here requires a release far newer than that. dep-scan's record for this CVE carries a malformed version range that matches every version, so it flags any x/net. ([reference](https://pkg.go.dev/vuln/GO-2023-2102)) |
+### Assessments that no longer match anything
+
+Remove these from [assessments.yml](assessments.yml):
+
+- CVE-2023-44487 on `golang.org/x/net`
 
 ## Pinned components
 
@@ -49,7 +50,7 @@ Software fetched into the images by an explicit pin, and who is responsible for 
 | Go toolchain (build stage) | `GO_VERSION=1.27` in `infra/orchestrator/Dockerfile` | [The Go project](https://github.com/golang/go/issues) | Official Go images; build stage only, the orchestrator ships on distroless. |
 | Distroless base (orchestrator, socket-proxy) | `gcr.io/distroless/static-debian12:nonroot` @ `sha256:afa5c872c891…` in `infra/orchestrator/Dockerfile` | [GoogleContainerTools/distroless (Google)](https://github.com/GoogleContainerTools/distroless/issues) | Minimal static base with no shell or package manager. |
 | Squid, HAProxy, dnsmasq (egress proxy) | `debian:bookworm-slim` @ `sha256:e67eeead736f…` in `infra/squid/Dockerfile` | [Debian packages of Squid, HAProxy and dnsmasq](https://security-tracker.debian.org/tracker/) | Installed from Debian so they receive Debian security updates on every rebuild. |
-| OpenTelemetry Collector Builder | `golang:1.27.4-alpine3.24` @ `sha256:70bd7ddea8b6…` in `infra/collector/Dockerfile` | [OpenTelemetry (CNCF)](https://github.com/open-telemetry/opentelemetry-collector/issues) | Builds the telemetry collector from a pinned OCB release. |
+| OpenTelemetry Collector Builder | `golang:1.27.5-alpine3.24` @ `sha256:73ccbb50bd7a…` in `infra/collector/Dockerfile` | [OpenTelemetry (CNCF)](https://github.com/open-telemetry/opentelemetry-collector/issues) | Builds the telemetry collector from a pinned OCB release. |
 
 ## Upstreams not in the registry
 
